@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muradiye Özcan - CV</title>
+    <style>
+        :root {
+            --bg: #111827;
+            --text: #9ca3af;
+            --title: #f3f4f6;
+            --card: #1f2937;
+            --border: #374151;
+        }
+        [data-theme="light"] {
+            --bg: #f9fafb;
+            --text: #4b5563;
+            --title: #1f2937;
+            --card: #ffffff;
+            --border: #e5e7eb;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; transition: all 0.2s ease; }
+        body {
+            font-family: system-ui, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.5;
+            padding: 20px;
+        }
+        .container { max-width: 650px; margin: 0 auto; position: relative; }
+        .btn {
+            position: absolute; top: 10px; right: 0;
+            background: var(--card); color: var(--text);
+            border: 1px solid var(--border); padding: 6px 12px;
+            border-radius: 20px; cursor: pointer; font-size: 0.8rem;
+        }
+        header { margin: 40px 0 30px 0; }
+        h1 { color: var(--title); font-size: 2rem; margin-bottom: 5px; }
+        h2 { color: var(--title); font-size: 1.3rem; margin: 25px 0 10px 0; border-bottom: 1px solid var(--border); padding-bottom: 5px; }
+        .job, .info-item { margin-bottom: 15px; }
+        .job-title { font-weight: bold; color: var(--title); }
+        .job-time { font-size: 0.9rem; color: var(--text); opacity: 0.8; }
+        ul { margin-left: 20px; margin-top: 5px; }
+        li { margin-bottom: 3px; }
+        .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+        .badge { background: var(--card); border: 1px solid var(--border); padding: 4px 10px; border-radius: 6px; font-size: 0.85rem; }
+        a { color: var(--text); text-decoration: none; font-weight: bold; }
+        a:hover { border-bottom: 1px solid var(--text); }
+        footer { text-align: center; margin-top: 40px; font-size: 0.8rem; opacity: 0.7; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <button class="btn" id="toggle">☀️ Aydınlık Mod</button>
+
+        <header>
+            <h1>Muradiye Özcan</h1>
+            <p>Üretim & Montaj Elemanı (D.Yılı: 1984)</p>
+        </header>
+
+        <section>
+            <h2>Özet</h2>
+            <p>Vestel ve Form Plastik gibi büyük tesislerde edindiğim 6 yıldan fazla tecrübeyle; üretim, montaj ve konveyör hattı süreçlerinde disiplinli ve kalite odaklı çalışan bir üretim elemanıyım.</p>
+        </section>
+
+        <section>
+            <h2>Deneyim</h2>
+            <div class="job">
+                <div class="job-title">Form Plastik</div>
+                <div class="job-time">Üretim Elemanı (2.5 Yıl)</div>
+                <ul>
+                    <li>Plastik enjeksiyon hattı operasyonları ve kalite kontrolü.</li>
+                    <li>Müşteri talebine göre paketleme ve sevk hazırlığı.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-title">Vestel Beyaz Eşya</div>
+                <div class="job-time">Montaj Elemanı / Konveyör Operatörü (4 Yıl)</div>
+                <ul>
+                    <li>Seri üretim hattında beyaz eşya parçalarının montajı (3.5 Yıl).</li>
+                    <li>Konveyör bant akış takibi ve hızlı ürün birleştirme (6 Ay).</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-title">Yemek Şirketi</div>
+                <div class="job-time">Mutfak Elemanı (4 Ay)</div>
+                <p>Hijyen kurallarına uygun yemek hazırlama ve servis süreçleri.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Beceriler</h2>
+            <div class="badges">
+                <span class="badge">Seri Üretim & Montaj</span>
+                <span class="badge">Hat & Konveyör Takibi</span>
+                <span class="badge">Kalite Kontrol</span>
+                <span class="badge">İş Disiplini & Ekip Çalışması</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Eğitim</h2>
+            <p>Açık Lise (Devam ediyor)</p>
+        </section>
+
+        <section>
+            <h2>İletişim</h2>
+            <div class="info-item">📞 <strong>Telefon:</strong> <a href="tel:+905428243615">0542 824 36 15</a></div>
+            <div class="info-item">📧 <strong>E-posta:</strong> <a href="mailto:muradiyeozcan4545@gmail.com">muradiyeozcan4545@gmail.com</a></div>
+            <div class="info-item">📸 <strong>Instagram:</strong> <a href="https://instagram.com" target="_blank">@muradiye.ozcan.18</a></div>
+            <div class="info-item">📍 <strong>Adres:</strong> Şehitler 715 Sk 11/1 No:1 Şehzadeler / Manisa</div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Muradiye Özcan.</p>
+        </footer>
+    </div>
+
+    <script>
+        const btn = document.getElementById('toggle');
+        btn.addEventListener('click', () => {
+            const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+            if (isLight) {
+                document.documentElement.removeAttribute('data-theme');
+                btn.innerHTML = '☀️ Aydınlık Mod';
+            } else {
+                document.documentElement.setAttribute('data-theme', 'light');
+                btn.innerHTML = '🌙 Karanlık Mod';
+            }
+        });
+    </script>
+</body>
+</html>
+
